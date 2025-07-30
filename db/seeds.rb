@@ -16,5 +16,17 @@ categories = [
   {
     name: "Produits de Papier",
     image: "paper-products.webp"
+  },
+  {
+    name: "Nettoyant et Savons",
+    image: "liquid-soaps.jpg"
+  },
+  {
+    name: "Emballage Alimentaire",
+    image: "food-packaging.webp"
+  },
+  {
+    name: "Distributeurs de Papier",
+    image: "paper-container.webp"
   }
 ]
