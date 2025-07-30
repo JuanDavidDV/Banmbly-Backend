@@ -30,3 +30,18 @@ categories = [
     image: "paper-container.webp"
   }
 ]
+
+categories.each do |category_attr|
+  category = Category.create!(name: category_attr[:name])
+
+  image_path = Rails.root.join("app", "assets", "images", "categories", category_attr[:image])
+
+  if File.exist?(image_path)
+    category.images.attach(
+      io: File.open(image_path),
+      filename: category_attr[:image]
+    )
+  else
+    puts "Image not found for the category: #{category_attr[:name]} at #{image_path}"
+  end
+end
