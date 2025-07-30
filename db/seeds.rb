@@ -3,7 +3,7 @@ Product.destroy_all
 User.destroy_all
 Dueno.destroy_all
 
-# Creates categories
+# Categories
 categories = [
   {
     name: "Sac à Ordures",
@@ -31,6 +31,14 @@ categories = [
   }
 ]
 
+# Products
+products = [
+  {
+    name: 
+  }
+]
+
+# Creates categories
 categories.each do |category_attr|
   category = Category.create!(name: category_attr[:name])
 
