@@ -34,7 +34,7 @@ categories = [
 # Products
 products = [
   {
-    name: 
+    name: ""
   }
 ]
 
