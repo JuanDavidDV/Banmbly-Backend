@@ -99,13 +99,40 @@ products = [
     category_name: "Produits de Papier"
   },
   {
-    name: "Liquid Soap",
+    name: "Orange Liquid Soap",
     price: nil,
     code: "d9d9d",
     description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
     image_folder_category: "LiquidSoap",
     image_folder_product: "Orange",
     category_name: "Nettoyant et Savons"
+  },
+  {
+    name: "Box Container",
+    price: nil,
+    code: "op0d",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "FoodPackaging",
+    image_folder_product: "Box",
+    category_name: "Emballage Alimentaire"
+  },
+  {
+    name: "Cup Container",
+    price: nil,
+    code: "di9d9d",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "FoodPackaging",
+    image_folder_product: "Cup",
+    category_name: "Emballage Alimentaire"
+  },
+  {
+    name: "Toilet Paper Container",
+    price: nil,
+    code: "we3e3",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "PaperContainer",
+    image_folder_product: "LongPaperContainer",
+    category_name: "Distributeurs de Papier"
   }
 ]
 
