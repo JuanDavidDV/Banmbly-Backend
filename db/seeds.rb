@@ -54,13 +54,42 @@ end
 # Products
 products = [
   {
-    name: "Bolsa 1",
+    name: "Bolsa",
     price: nil,
     code: "q1w2e3",
     description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-    image_folder: "TrashBags",
+    image_folder_category: "TrashBags",
+    image_folder_product: "Bolsa",
     category_name: "Sac à Ordures"
-  }
+  },
+  {
+    name: "Jabon",
+    price: nil,
+    code: "q9o9w",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "CleaningProducts",
+    image_folder_product: "Jabon",
+    category_name: "Produits Sanitaires"
+  },
+  {
+    name: "Guantes",
+    price: nil,
+    code: "w9i2",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "CleaningProducts",
+    image_folder_product: "Guantes",
+    category_name: "Produits Sanitaires"
+  },
+  {
+    name: "Toilet Paper",
+    price: nil,
+    code: "efrf45",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "PaperProducts",
+    image_folder_product: "ToiletPaper",
+    category_name: "Produits de Papier"
+  },
+  {}
 ]
 
 products.each do |product_attr|
@@ -74,7 +103,7 @@ products.each do |product_attr|
     category: category
   )
 
-  image_folder_path = Rails.root.join("app", "assets", "images", "products", product_attr[:image_folder])
+  image_folder_path = Rails.root.join("app", "assets", "images", "products", product_attr[:image_folder_category], product_attr[:image_folder_product])
 
   if Dir.exist?(image_folder_path)
     image_files = Dir.glob("#{image_folder_path}/*.{jpg,jpeg,png,webp}")
