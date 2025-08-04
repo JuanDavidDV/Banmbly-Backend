@@ -63,4 +63,34 @@ products = [
   }
 ]
 
+products.each do |product_attr|
+  category = category_records[product_attr[:category_name]]
 
+  product = Product.create!(
+    name: product_attr[:name],
+    price: product_attr[:price],
+    code: product_attr[:code],
+    description: product_attr[:description],
+    category: category
+  )
+
+  image_folder_path = Rails.root.join("app", "assets", "images", "products", product_attr[:image_folder])
+
+  if Dir.exist?(image_folder_path)
+    image_files = Dir.glob("#{image_folder_path}/*.{jpg,jpeg,png,webp}")
+
+    if image_files.empty?
+      puts "There were no images found in #{image_folder_path} for product #{product.name}"
+    else
+      image_files.each do |image_file|
+        product.images.attach(
+          io: File.open(image_file),
+          filename: File.basename(image_file)
+        )
+      end
+    end
+
+  else
+    puts "The following image folder was not found: #{image_folder_path} for the product #{product.name}"
+  end
+end
