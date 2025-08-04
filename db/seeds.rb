@@ -89,7 +89,24 @@ products = [
     image_folder_product: "ToiletPaper",
     category_name: "Produits de Papier"
   },
-  {}
+  {
+    name: "Kleenex",
+    price: nil,
+    code: "w93if8",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "PaperProducts",
+    image_folder_product: "Kleenex",
+    category_name: "Produits de Papier"
+  },
+  {
+    name: "Liquid Soap",
+    price: nil,
+    code: "d9d9d",
+    description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    image_folder_category: "LiquidSoap",
+    image_folder_product: "Orange",
+    category_name: "Nettoyant et Savons"
+  }
 ]
 
 products.each do |product_attr|
