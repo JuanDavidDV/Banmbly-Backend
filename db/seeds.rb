@@ -1,8 +1,3 @@
-Category.destroy_all
-Product.destroy_all
-User.destroy_all
-Dueno.destroy_all
-
 # This is a hash that maps the catgory names to their records
 category_records = {}
 
@@ -167,3 +162,5 @@ products.each do |product_attr|
     puts "The following image folder was not found: #{image_folder_path} for the product #{product.name}"
   end
 end
+
+puts "Seed file has been successfully executed!"
