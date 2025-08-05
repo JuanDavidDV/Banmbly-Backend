@@ -53,3 +53,5 @@ group :development, :test do
 end
 
 gem "devise", "~> 4.9.4"
+
+gem "active_model_serializers"
