@@ -3,14 +3,6 @@ class HomeController < ApplicationController
 
   def index
     @categories = Category.all
-
-    render json: @categories.map { |category|
-      {
-        id: category.id,
-        name: category.name,
-        slug: category.slug,
-        image_url: category.image_url
-      }
-    }
+    render json: @categories
   end
 end
