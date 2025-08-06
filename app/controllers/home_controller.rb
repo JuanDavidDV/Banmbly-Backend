@@ -1,8 +1,7 @@
 class HomeController < ApplicationController
-  include Rails.application.routes.url_helpers  # remeber to update this in production environment inside config folder
-
   def index
     @categories = Category.all
-    render json: @categories
+    serialized = CategorySerializer.new(@categories).serializable_hash
+    render json: serialized[:data].map { |category| category[:attributes] }
   end
 end

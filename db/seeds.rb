@@ -37,7 +37,7 @@ categories.each do |category_attr|
   image_path = Rails.root.join("app", "assets", "images", "categories", category_attr[:image])
 
   if File.exist?(image_path)
-    category.images.attach(
+    category.image.attach(
       io: File.open(image_path),
       filename: category_attr[:image]
     )

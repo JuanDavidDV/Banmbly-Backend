@@ -9,6 +9,4 @@ Rails.application.routes.draw do
       resources :products, param: :slug
     end
   end
-
-  get "*path", to: "home#index" # Redirect innexisitng URLs to index route. Useful when handling with React Router components without interfering with Rails routes
 end

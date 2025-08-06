@@ -55,3 +55,5 @@ end
 gem "devise", "~> 4.9.4"
 
 gem "active_model_serializers"
+
+gem "jsonapi-serializer", "~> 2.2"
