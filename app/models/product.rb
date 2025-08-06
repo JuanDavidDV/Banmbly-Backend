@@ -5,4 +5,12 @@ class Product < ApplicationRecord
   has_many :cart_items, dependent: :destroy
 
   validates :name, presence: true
+
+  before_save :slugify
+
+  private
+
+  def slugify
+    self.slug = name.parameterize
+  end
 end
