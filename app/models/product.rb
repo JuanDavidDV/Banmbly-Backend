@@ -8,6 +8,10 @@ class Product < ApplicationRecord
 
   before_save :slugify
 
+  def image_url
+    Rails.application.routes.url_helpers.rails_blob_url(image, disposition: "inline", only_path: false) if image.attached?
+  end
+
   private
 
   def slugify
