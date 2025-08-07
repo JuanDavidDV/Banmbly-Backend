@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.0].define(version: 2025_08_05_204438) do
+ActiveRecord::Schema[8.0].define(version: 2025_08_07_150036) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -97,7 +97,9 @@ ActiveRecord::Schema[8.0].define(version: 2025_08_05_204438) do
     t.datetime "updated_at", null: false
     t.bigint "category_id", null: false
     t.string "code"
+    t.string "slug"
     t.index ["category_id"], name: "index_products_on_category_id"
+    t.index ["slug"], name: "index_products_on_slug", unique: true
   end
 
   create_table "users", force: :cascade do |t|
