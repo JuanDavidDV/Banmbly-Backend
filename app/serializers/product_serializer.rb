@@ -1,4 +1,4 @@
 class ProductSerializer
   include JSONAPI::Serializer
-  attributes :id, :name, :image_url, :slug, :code
+  attributes :id, :name, :image_url, :slug, :code, :description
 end
