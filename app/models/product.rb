@@ -18,6 +18,10 @@ class Product < ApplicationRecord
     end
   end
 
+  def description_body
+    description&.body&.to_plain_text || ""  # description&.body: accesses the rich text content’s body safely (avoids errors if description is nil) .to_plain_text: strips all HTML and formatting, returning only raw text. || "": returns an empty string if there’s no description.
+  end
+
   private
 
   def slugify
